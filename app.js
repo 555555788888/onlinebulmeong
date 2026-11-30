@@ -1048,7 +1048,7 @@
     const heat = marshmallowHeat(mx, my);
 
     if (isRoasting) {
-      roastProgress = Math.min(1.6, roastProgress + 0.00105 * heat * fireIntensity);
+      roastProgress = Math.min(1.6, roastProgress + 0.0012 * heat * fireIntensity * (frameDt * 60));
     }
     const p = roastProgress;
 
@@ -1808,6 +1808,7 @@
   let lastNow = performance.now();
   let cssTick = 0;
   let frameErrors = 0;
+  let frameDt = 1 / 60;
 
   function animate(now) {
     try {
@@ -1821,6 +1822,7 @@
   function frame(now) {
     const dt = Math.min(0.05, (now - lastNow) / 1000);
     lastNow = now;
+    frameDt = dt;
     const t = now / 1000;
 
     ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
