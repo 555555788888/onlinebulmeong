@@ -50,25 +50,24 @@
 
 ---
 
-## GitHub Pages 배포 방법
+## GitHub Pages 배포
 
-1. 이 폴더를 저장소 루트로 올립니다.
-   ```bash
-   git remote add origin https://github.com/<사용자>/<저장소>.git
-   git push -u origin main
-   ```
-2. 저장소 **Settings → Pages**에서 *Source: Deploy from a branch*, *Branch: `main` / `(root)`* 선택
-3. 잠시 뒤 `https://<사용자>.github.io/<저장소>/` 로 열립니다.
+- 저장소: `https://github.com/555555788888/onlinebulmeong`
+- 사이트: **`https://555555788888.github.io/onlinebulmeong/`**
+- `main`과 `gh-pages` 두 브랜치에 같은 내용이 올라가 있고, Pages는 `gh-pages / (root)` 소스로 동작합니다.
+- 이 폴더를 그대로 저장소 루트로 올리면 됩니다.
+  ```bash
+  git remote add origin https://github.com/555555788888/onlinebulmeong.git
+  git push -u origin main && git push -u origin HEAD:gh-pages
+  ```
 
-### 배포 후 한 가지 수정
+### OG 이미지 주소
 
-`index.html`의 OG 이미지 주소는 상대 경로(`og-image.png`)입니다.
-카카오톡·페이스북 같은 공유 미리보기는 절대 주소만 읽으므로, 배포 주소가 정해지면 아래 세 줄을
-`https://<사용자>.github.io/<저장소>/og-image.png` 로 바꿔 주세요.
+공유 미리보기는 절대 주소만 읽으므로 `index.html`의 OG 이미지는 배포 주소로 넣어 두었습니다.
 
 ```html
-<meta property="og:image" content="og-image.png" />
-<meta name="twitter:image" content="og-image.png" />
+<meta property="og:image" content="https://555555788888.github.io/onlinebulmeong/og-image.png" />
+<meta name="twitter:image" content="https://555555788888.github.io/onlinebulmeong/og-image.png" />
 ```
 
 ---
