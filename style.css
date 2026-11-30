@@ -124,6 +124,9 @@ body {
   letter-spacing: 0.01em;
   color: rgba(255, 224, 196, 0.66);
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95), 0 2px 12px rgba(0, 0, 0, 0.85);
+  padding: 7px 20px;
+  border-radius: 999px;
+  background: radial-gradient(58% 130% at 50% 50%, rgba(8, 6, 10, 0.55) 0%, rgba(8, 6, 10, 0.32) 55%, rgba(8, 6, 10, 0) 100%);
   pointer-events: none;
   z-index: 10;
   transition: opacity 0.7s ease, transform 0.7s ease;
