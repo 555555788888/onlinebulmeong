@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0" />
+  <title>온라인 불멍 — 밤하늘 아래 타닥타닥 모닥불</title>
+
+  <meta name="description" content="밤하늘 아래 타닥타닥 타오르는 모닥불. 장작을 넣고, 은하수를 켜고, 마시멜로를 구워 보세요. 아무것도 하지 않아도 좋은 시간." />
+  <meta name="theme-color" content="#06080f" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="format-detection" content="telephone=no" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="온라인 불멍" />
+  <meta property="og:title" content="온라인 불멍 — 밤하늘 아래 타닥타닥 모닥불" />
+  <meta property="og:description" content="장작을 클릭하면 불꽃이 타오르고 불티가 솟아오릅니다. 은하수를 켜고, 마시멜로를 구워 보세요." />
+  <meta property="og:image" content="og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="온라인 불멍 — 밤하늘 아래 타닥타닥 모닥불" />
+  <meta name="twitter:description" content="장작을 클릭하면 불꽃이 타오르고 불티가 솟아오릅니다." />
+  <meta name="twitter:image" content="og-image.png" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="불멍" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="fireCanvas" aria-label="밤하늘 아래 타오르는 모닥불"></canvas>
+
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="header">
+    <h1>불멍</h1>
+    <div class="timer" id="timer" aria-live="off">00:00</div>
+  </header>
+
+  <p class="guide" id="guideText">장작을 클릭하면 불꽃이 타오르고 불티가 솟아오릅니다</p>
+
+  <nav class="controls" aria-label="모닥불 컨트롤">
+    <button class="btn" id="addWoodBtn" type="button" aria-label="장작 넣기">🪵 장작 넣기</button>
+    <button class="btn" id="auroraBtn" type="button" aria-pressed="true" aria-label="은하수 표시 전환">🌌 은하수 ON</button>
+    <button class="btn" id="marshmallowBtn" type="button" aria-pressed="false" aria-label="마시멜로 굽기 전환">🍡 마시멜로 굽기</button>
+    <button class="btn" id="soundBtn" type="button" aria-pressed="false" aria-label="장작소리 전환">🔇 장작소리 OFF</button>
+    <button class="btn" id="hideUiBtn" type="button" aria-label="화면만 보기">👁️ 화면만 보기</button>
+  </nav>
+
+  <div class="restore-hint">더블클릭하면 메뉴가 다시 나타납니다</div>
+
+  <noscript>
+    <p style="position:fixed;inset:auto 0 50% 0;text-align:center;color:#ffd9b8;">
+      이 페이지는 자바스크립트가 필요합니다.
+    </p>
+  </noscript>
+
+  <script src="app.js"></script>
+</body>
+</html>
